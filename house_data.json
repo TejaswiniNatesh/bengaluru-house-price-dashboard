@@ -1,0 +1,4476 @@
+{
+  "meta": {
+    "real_data": false,
+    "source": "synthetic"
+  },
+  "summary": {
+    "total_listings": 420,
+    "avg_price": 107.31,
+    "median_price": 100.37,
+    "min_price": 20.18,
+    "max_price": 311.73,
+    "avg_ppsf": 7042.0,
+    "locations": 15,
+    "avg_bhk": 2.7
+  },
+  "location_stats": [
+    {
+      "location": "Rajajinagar",
+      "avg_price": 143.46,
+      "median_price": 143.71,
+      "avg_ppsf": 7731.0,
+      "count": 18
+    },
+    {
+      "location": "Indiranagar",
+      "avg_price": 140.35,
+      "median_price": 126.91,
+      "avg_ppsf": 9466.0,
+      "count": 24
+    },
+    {
+      "location": "Jayanagar",
+      "avg_price": 137.66,
+      "median_price": 131.54,
+      "avg_ppsf": 8892.0,
+      "count": 20
+    },
+    {
+      "location": "Koramangala",
+      "avg_price": 136.09,
+      "median_price": 111.72,
+      "avg_ppsf": 9064.0,
+      "count": 35
+    },
+    {
+      "location": "Malleshwaram",
+      "avg_price": 130.26,
+      "median_price": 132.93,
+      "avg_ppsf": 8877.0,
+      "count": 17
+    },
+    {
+      "location": "HSR Layout",
+      "avg_price": 126.17,
+      "median_price": 121.24,
+      "avg_ppsf": 8449.0,
+      "count": 35
+    },
+    {
+      "location": "JP Nagar",
+      "avg_price": 102.17,
+      "median_price": 88.79,
+      "avg_ppsf": 6688.0,
+      "count": 26
+    },
+    {
+      "location": "Whitefield",
+      "avg_price": 100.86,
+      "median_price": 100.98,
+      "avg_ppsf": 6226.0,
+      "count": 33
+    },
+    {
+      "location": "Hebbal",
+      "avg_price": 100.67,
+      "median_price": 90.46,
+      "avg_ppsf": 7578.0,
+      "count": 28
+    },
+    {
+      "location": "BTM Layout",
+      "avg_price": 99.74,
+      "median_price": 100.79,
+      "avg_ppsf": 7233.0,
+      "count": 25
+    },
+    {
+      "location": "Sarjapur Road",
+      "avg_price": 92.93,
+      "median_price": 88.72,
+      "avg_ppsf": 5988.0,
+      "count": 41
+    },
+    {
+      "location": "Marathahalli",
+      "avg_price": 88.81,
+      "median_price": 84.24,
+      "avg_ppsf": 5607.0,
+      "count": 46
+    },
+    {
+      "location": "Bannerghatta Rd",
+      "avg_price": 88.11,
+      "median_price": 83.42,
+      "avg_ppsf": 5654.0,
+      "count": 16
+    },
+    {
+      "location": "Electronic City",
+      "avg_price": 78.84,
+      "median_price": 78.1,
+      "avg_ppsf": 4892.0,
+      "count": 36
+    },
+    {
+      "location": "Yelahanka",
+      "avg_price": 76.6,
+      "median_price": 78.06,
+      "avg_ppsf": 5353.0,
+      "count": 20
+    }
+  ],
+  "bhk_stats": [
+    {
+      "bhk": 1,
+      "count": 32,
+      "avg_price": 39.97
+    },
+    {
+      "bhk": 2,
+      "count": 139,
+      "avg_price": 79.45
+    },
+    {
+      "bhk": 3,
+      "count": 170,
+      "avg_price": 115.63
+    },
+    {
+      "bhk": 4,
+      "count": 61,
+      "avg_price": 157.44
+    },
+    {
+      "bhk": 5,
+      "count": 18,
+      "avg_price": 193.69
+    }
+  ],
+  "size_stats": [
+    {
+      "range": "0\u2013600 sqft",
+      "avg_price": 38.04,
+      "count": 22
+    },
+    {
+      "range": "600\u2013900 sqft",
+      "avg_price": 51.28,
+      "count": 19
+    },
+    {
+      "range": "900\u20131200 sqft",
+      "avg_price": 78.68,
+      "count": 97
+    },
+    {
+      "range": "1200\u20131600 sqft",
+      "avg_price": 96.68,
+      "count": 99
+    },
+    {
+      "range": "1600\u20132500 sqft",
+      "avg_price": 131.45,
+      "count": 154
+    },
+    {
+      "range": "2500\u20132500+ sqft",
+      "avg_price": 200.4,
+      "count": 29
+    }
+  ],
+  "bath_stats": [
+    {
+      "bath": 1,
+      "count": 26,
+      "avg_price": 40.5
+    },
+    {
+      "bath": 2,
+      "count": 272,
+      "avg_price": 96.12
+    },
+    {
+      "bath": 3,
+      "count": 98,
+      "avg_price": 137.91
+    },
+    {
+      "bath": 4,
+      "count": 18,
+      "avg_price": 176.29
+    },
+    {
+      "bath": 5,
+      "count": 6,
+      "avg_price": 197.45
+    }
+  ],
+  "price_dist": [
+    {
+      "range": "<25L",
+      "count": 3
+    },
+    {
+      "range": "25\u201350L",
+      "count": 29
+    },
+    {
+      "range": "50\u201375L",
+      "count": 79
+    },
+    {
+      "range": "75\u2013100L",
+      "count": 98
+    },
+    {
+      "range": "100\u2013150L",
+      "count": 141
+    },
+    {
+      "range": "150\u2013200L",
+      "count": 51
+    },
+    {
+      "range": "200\u2013300L",
+      "count": 17
+    },
+    {
+      "range": "300\u2013500L",
+      "count": 2
+    },
+    {
+      "range": "500L+",
+      "count": 0
+    }
+  ],
+  "society_stats": [
+    {
+      "society_type": "Apartment Complex",
+      "count": 69,
+      "avg_price": 108.1
+    },
+    {
+      "society_type": "Builder Floor",
+      "count": 90,
+      "avg_price": 102.81
+    },
+    {
+      "society_type": "Gated Community",
+      "count": 83,
+      "avg_price": 103.35
+    },
+    {
+      "society_type": "Independent House",
+      "count": 83,
+      "avg_price": 105.26
+    },
+    {
+      "society_type": "Villa",
+      "count": 95,
+      "avg_price": 116.25
+    }
+  ],
+  "listings": [
+    {
+      "id": 1,
+      "location": "Hebbal",
+      "bhk": 1,
+      "sqft": 551,
+      "bath": 1,
+      "society_type": "Gated Community",
+      "price": 45.75,
+      "price_per_sqft": 8303
+    },
+    {
+      "id": 2,
+      "location": "Sarjapur Road",
+      "bhk": 1,
+      "sqft": 616,
+      "bath": 1,
+      "society_type": "Gated Community",
+      "price": 35.75,
+      "price_per_sqft": 5804
+    },
+    {
+      "id": 3,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1604,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 97.74,
+      "price_per_sqft": 6094
+    },
+    {
+      "id": 4,
+      "location": "Bannerghatta Rd",
+      "bhk": 2,
+      "sqft": 960,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 50.99,
+      "price_per_sqft": 5311
+    },
+    {
+      "id": 5,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1027,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 104.37,
+      "price_per_sqft": 10163
+    },
+    {
+      "id": 6,
+      "location": "Koramangala",
+      "bhk": 4,
+      "sqft": 2467,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 240.03,
+      "price_per_sqft": 9730
+    },
+    {
+      "id": 7,
+      "location": "Jayanagar",
+      "bhk": 2,
+      "sqft": 1141,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 84.77,
+      "price_per_sqft": 7429
+    },
+    {
+      "id": 8,
+      "location": "Malleshwaram",
+      "bhk": 4,
+      "sqft": 2353,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 180.25,
+      "price_per_sqft": 7660
+    },
+    {
+      "id": 9,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 1000,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 91.59,
+      "price_per_sqft": 9159
+    },
+    {
+      "id": 10,
+      "location": "JP Nagar",
+      "bhk": 2,
+      "sqft": 901,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 57.54,
+      "price_per_sqft": 6386
+    },
+    {
+      "id": 11,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 1126,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 113.53,
+      "price_per_sqft": 10083
+    },
+    {
+      "id": 12,
+      "location": "Indiranagar",
+      "bhk": 4,
+      "sqft": 2132,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 169.49,
+      "price_per_sqft": 7950
+    },
+    {
+      "id": 13,
+      "location": "Jayanagar",
+      "bhk": 3,
+      "sqft": 1762,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 154.5,
+      "price_per_sqft": 8768
+    },
+    {
+      "id": 14,
+      "location": "Jayanagar",
+      "bhk": 2,
+      "sqft": 1188,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 133.97,
+      "price_per_sqft": 11277
+    },
+    {
+      "id": 15,
+      "location": "Koramangala",
+      "bhk": 1,
+      "sqft": 646,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 50.49,
+      "price_per_sqft": 7816
+    },
+    {
+      "id": 16,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1894,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 139.25,
+      "price_per_sqft": 7352
+    },
+    {
+      "id": 17,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1319,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 82.62,
+      "price_per_sqft": 6264
+    },
+    {
+      "id": 18,
+      "location": "Marathahalli",
+      "bhk": 5,
+      "sqft": 2358,
+      "bath": 4,
+      "society_type": "Builder Floor",
+      "price": 162.74,
+      "price_per_sqft": 6902
+    },
+    {
+      "id": 19,
+      "location": "Jayanagar",
+      "bhk": 4,
+      "sqft": 2103,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 157.21,
+      "price_per_sqft": 7476
+    },
+    {
+      "id": 20,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 2006,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 135.01,
+      "price_per_sqft": 6730
+    },
+    {
+      "id": 21,
+      "location": "Whitefield",
+      "bhk": 4,
+      "sqft": 2677,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 154.7,
+      "price_per_sqft": 5779
+    },
+    {
+      "id": 22,
+      "location": "BTM Layout",
+      "bhk": 2,
+      "sqft": 911,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 69.85,
+      "price_per_sqft": 7667
+    },
+    {
+      "id": 23,
+      "location": "Bannerghatta Rd",
+      "bhk": 2,
+      "sqft": 920,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 55.05,
+      "price_per_sqft": 5984
+    },
+    {
+      "id": 24,
+      "location": "Jayanagar",
+      "bhk": 3,
+      "sqft": 1726,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 125.5,
+      "price_per_sqft": 7271
+    },
+    {
+      "id": 25,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1804,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 83.87,
+      "price_per_sqft": 4649
+    },
+    {
+      "id": 26,
+      "location": "HSR Layout",
+      "bhk": 1,
+      "sqft": 599,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 37.78,
+      "price_per_sqft": 6307
+    },
+    {
+      "id": 27,
+      "location": "Malleshwaram",
+      "bhk": 1,
+      "sqft": 568,
+      "bath": 1,
+      "society_type": "Builder Floor",
+      "price": 50.96,
+      "price_per_sqft": 8972
+    },
+    {
+      "id": 28,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1357,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 88.72,
+      "price_per_sqft": 6538
+    },
+    {
+      "id": 29,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 849,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 71.56,
+      "price_per_sqft": 8429
+    },
+    {
+      "id": 30,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1933,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 117.96,
+      "price_per_sqft": 6102
+    },
+    {
+      "id": 31,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 802,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 74.76,
+      "price_per_sqft": 9322
+    },
+    {
+      "id": 32,
+      "location": "Koramangala",
+      "bhk": 3,
+      "sqft": 1793,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 169.89,
+      "price_per_sqft": 9475
+    },
+    {
+      "id": 33,
+      "location": "Indiranagar",
+      "bhk": 3,
+      "sqft": 1734,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 155.43,
+      "price_per_sqft": 8964
+    },
+    {
+      "id": 34,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1916,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 141.45,
+      "price_per_sqft": 7383
+    },
+    {
+      "id": 35,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 1742,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 141.75,
+      "price_per_sqft": 8137
+    },
+    {
+      "id": 36,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1836,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 129.31,
+      "price_per_sqft": 7043
+    },
+    {
+      "id": 37,
+      "location": "BTM Layout",
+      "bhk": 2,
+      "sqft": 1204,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 88.67,
+      "price_per_sqft": 7365
+    },
+    {
+      "id": 38,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1976,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 127.18,
+      "price_per_sqft": 6436
+    },
+    {
+      "id": 39,
+      "location": "JP Nagar",
+      "bhk": 4,
+      "sqft": 2383,
+      "bath": 4,
+      "society_type": "Villa",
+      "price": 154.19,
+      "price_per_sqft": 6470
+    },
+    {
+      "id": 40,
+      "location": "Marathahalli",
+      "bhk": 4,
+      "sqft": 2727,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 134.83,
+      "price_per_sqft": 4944
+    },
+    {
+      "id": 41,
+      "location": "BTM Layout",
+      "bhk": 1,
+      "sqft": 574,
+      "bath": 1,
+      "society_type": "Villa",
+      "price": 46.64,
+      "price_per_sqft": 8125
+    },
+    {
+      "id": 42,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1863,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 157.79,
+      "price_per_sqft": 8470
+    },
+    {
+      "id": 43,
+      "location": "Whitefield",
+      "bhk": 4,
+      "sqft": 2095,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 127.67,
+      "price_per_sqft": 6094
+    },
+    {
+      "id": 44,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1344,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 134.56,
+      "price_per_sqft": 10012
+    },
+    {
+      "id": 45,
+      "location": "JP Nagar",
+      "bhk": 2,
+      "sqft": 1163,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 71.53,
+      "price_per_sqft": 6150
+    },
+    {
+      "id": 46,
+      "location": "Electronic City",
+      "bhk": 2,
+      "sqft": 1091,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 46.98,
+      "price_per_sqft": 4306
+    },
+    {
+      "id": 47,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1350,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 88.19,
+      "price_per_sqft": 6533
+    },
+    {
+      "id": 48,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1037,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 63.07,
+      "price_per_sqft": 6082
+    },
+    {
+      "id": 49,
+      "location": "Jayanagar",
+      "bhk": 2,
+      "sqft": 1120,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 111.3,
+      "price_per_sqft": 9938
+    },
+    {
+      "id": 50,
+      "location": "Bannerghatta Rd",
+      "bhk": 4,
+      "sqft": 2389,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 163.01,
+      "price_per_sqft": 6823
+    },
+    {
+      "id": 51,
+      "location": "Malleshwaram",
+      "bhk": 1,
+      "sqft": 553,
+      "bath": 1,
+      "society_type": "Apartment Complex",
+      "price": 51.44,
+      "price_per_sqft": 9302
+    },
+    {
+      "id": 52,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1465,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 123.82,
+      "price_per_sqft": 8452
+    },
+    {
+      "id": 53,
+      "location": "HSR Layout",
+      "bhk": 4,
+      "sqft": 1975,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 150.86,
+      "price_per_sqft": 7638
+    },
+    {
+      "id": 54,
+      "location": "Electronic City",
+      "bhk": 4,
+      "sqft": 2307,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 107.85,
+      "price_per_sqft": 4675
+    },
+    {
+      "id": 55,
+      "location": "Electronic City",
+      "bhk": 1,
+      "sqft": 604,
+      "bath": 1,
+      "society_type": "Gated Community",
+      "price": 32.4,
+      "price_per_sqft": 5364
+    },
+    {
+      "id": 56,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1033,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 61.44,
+      "price_per_sqft": 5948
+    },
+    {
+      "id": 57,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1668,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 89.16,
+      "price_per_sqft": 5345
+    },
+    {
+      "id": 58,
+      "location": "Electronic City",
+      "bhk": 1,
+      "sqft": 685,
+      "bath": 1,
+      "society_type": "Gated Community",
+      "price": 35.22,
+      "price_per_sqft": 5142
+    },
+    {
+      "id": 59,
+      "location": "Yelahanka",
+      "bhk": 2,
+      "sqft": 1060,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 58.97,
+      "price_per_sqft": 5563
+    },
+    {
+      "id": 60,
+      "location": "Marathahalli",
+      "bhk": 4,
+      "sqft": 2545,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 144.57,
+      "price_per_sqft": 5681
+    },
+    {
+      "id": 61,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1877,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 99.2,
+      "price_per_sqft": 5285
+    },
+    {
+      "id": 62,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1680,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 99.95,
+      "price_per_sqft": 5949
+    },
+    {
+      "id": 63,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1005,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 88.5,
+      "price_per_sqft": 8806
+    },
+    {
+      "id": 64,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 929,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 69.33,
+      "price_per_sqft": 7463
+    },
+    {
+      "id": 65,
+      "location": "Malleshwaram",
+      "bhk": 1,
+      "sqft": 463,
+      "bath": 1,
+      "society_type": "Independent House",
+      "price": 44.42,
+      "price_per_sqft": 9594
+    },
+    {
+      "id": 66,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1853,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 194.12,
+      "price_per_sqft": 10476
+    },
+    {
+      "id": 67,
+      "location": "Bannerghatta Rd",
+      "bhk": 2,
+      "sqft": 1202,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 55.59,
+      "price_per_sqft": 4625
+    },
+    {
+      "id": 68,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1330,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 69.69,
+      "price_per_sqft": 5240
+    },
+    {
+      "id": 69,
+      "location": "BTM Layout",
+      "bhk": 4,
+      "sqft": 1852,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 121.59,
+      "price_per_sqft": 6565
+    },
+    {
+      "id": 70,
+      "location": "Jayanagar",
+      "bhk": 3,
+      "sqft": 1431,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 123.41,
+      "price_per_sqft": 8624
+    },
+    {
+      "id": 71,
+      "location": "Bannerghatta Rd",
+      "bhk": 3,
+      "sqft": 1545,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 104.19,
+      "price_per_sqft": 6744
+    },
+    {
+      "id": 72,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1542,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 68.33,
+      "price_per_sqft": 4431
+    },
+    {
+      "id": 73,
+      "location": "Yelahanka",
+      "bhk": 1,
+      "sqft": 476,
+      "bath": 1,
+      "society_type": "Independent House",
+      "price": 20.18,
+      "price_per_sqft": 4239
+    },
+    {
+      "id": 74,
+      "location": "Jayanagar",
+      "bhk": 3,
+      "sqft": 1844,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 123.27,
+      "price_per_sqft": 6685
+    },
+    {
+      "id": 75,
+      "location": "Electronic City",
+      "bhk": 1,
+      "sqft": 480,
+      "bath": 1,
+      "society_type": "Builder Floor",
+      "price": 23.15,
+      "price_per_sqft": 4823
+    },
+    {
+      "id": 76,
+      "location": "Jayanagar",
+      "bhk": 3,
+      "sqft": 2002,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 182.6,
+      "price_per_sqft": 9121
+    },
+    {
+      "id": 77,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 1605,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 146.91,
+      "price_per_sqft": 9153
+    },
+    {
+      "id": 78,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1226,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 84.46,
+      "price_per_sqft": 6889
+    },
+    {
+      "id": 79,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 1037,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 109.43,
+      "price_per_sqft": 10553
+    },
+    {
+      "id": 80,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 1275,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 127.05,
+      "price_per_sqft": 9965
+    },
+    {
+      "id": 81,
+      "location": "HSR Layout",
+      "bhk": 1,
+      "sqft": 582,
+      "bath": 1,
+      "society_type": "Gated Community",
+      "price": 62.15,
+      "price_per_sqft": 10679
+    },
+    {
+      "id": 82,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1107,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 82.65,
+      "price_per_sqft": 7466
+    },
+    {
+      "id": 83,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 971,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 42.26,
+      "price_per_sqft": 4352
+    },
+    {
+      "id": 84,
+      "location": "Koramangala",
+      "bhk": 1,
+      "sqft": 640,
+      "bath": 1,
+      "society_type": "Independent House",
+      "price": 59.26,
+      "price_per_sqft": 9259
+    },
+    {
+      "id": 85,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 2006,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 94.27,
+      "price_per_sqft": 4699
+    },
+    {
+      "id": 86,
+      "location": "Malleshwaram",
+      "bhk": 3,
+      "sqft": 1848,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 186.86,
+      "price_per_sqft": 10111
+    },
+    {
+      "id": 87,
+      "location": "Electronic City",
+      "bhk": 2,
+      "sqft": 989,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 39.04,
+      "price_per_sqft": 3947
+    },
+    {
+      "id": 88,
+      "location": "Koramangala",
+      "bhk": 5,
+      "sqft": 3145,
+      "bath": 4,
+      "society_type": "Apartment Complex",
+      "price": 295.3,
+      "price_per_sqft": 9390
+    },
+    {
+      "id": 89,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1865,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 111.06,
+      "price_per_sqft": 5955
+    },
+    {
+      "id": 90,
+      "location": "HSR Layout",
+      "bhk": 4,
+      "sqft": 2185,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 178.26,
+      "price_per_sqft": 8158
+    },
+    {
+      "id": 91,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1535,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 81.95,
+      "price_per_sqft": 5339
+    },
+    {
+      "id": 92,
+      "location": "Electronic City",
+      "bhk": 4,
+      "sqft": 2559,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 128.51,
+      "price_per_sqft": 5022
+    },
+    {
+      "id": 93,
+      "location": "BTM Layout",
+      "bhk": 2,
+      "sqft": 1085,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 85.33,
+      "price_per_sqft": 7865
+    },
+    {
+      "id": 94,
+      "location": "Marathahalli",
+      "bhk": 1,
+      "sqft": 468,
+      "bath": 1,
+      "society_type": "Villa",
+      "price": 24.07,
+      "price_per_sqft": 5143
+    },
+    {
+      "id": 95,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 981,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 62.96,
+      "price_per_sqft": 6418
+    },
+    {
+      "id": 96,
+      "location": "Electronic City",
+      "bhk": 2,
+      "sqft": 1071,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 50.17,
+      "price_per_sqft": 4684
+    },
+    {
+      "id": 97,
+      "location": "Indiranagar",
+      "bhk": 3,
+      "sqft": 1626,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 153.11,
+      "price_per_sqft": 9416
+    },
+    {
+      "id": 98,
+      "location": "Electronic City",
+      "bhk": 2,
+      "sqft": 1330,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 52.99,
+      "price_per_sqft": 3984
+    },
+    {
+      "id": 99,
+      "location": "Whitefield",
+      "bhk": 1,
+      "sqft": 509,
+      "bath": 1,
+      "society_type": "Gated Community",
+      "price": 33.94,
+      "price_per_sqft": 6668
+    },
+    {
+      "id": 100,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 2236,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 123.42,
+      "price_per_sqft": 5520
+    },
+    {
+      "id": 101,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1786,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 140.35,
+      "price_per_sqft": 7858
+    },
+    {
+      "id": 102,
+      "location": "Koramangala",
+      "bhk": 3,
+      "sqft": 1461,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 110.01,
+      "price_per_sqft": 7530
+    },
+    {
+      "id": 103,
+      "location": "Bannerghatta Rd",
+      "bhk": 3,
+      "sqft": 1723,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 90.56,
+      "price_per_sqft": 5256
+    },
+    {
+      "id": 104,
+      "location": "Malleshwaram",
+      "bhk": 5,
+      "sqft": 2523,
+      "bath": 5,
+      "society_type": "Gated Community",
+      "price": 223.17,
+      "price_per_sqft": 8845
+    },
+    {
+      "id": 105,
+      "location": "BTM Layout",
+      "bhk": 2,
+      "sqft": 1177,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 78.66,
+      "price_per_sqft": 6683
+    },
+    {
+      "id": 106,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 2022,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 117.53,
+      "price_per_sqft": 5813
+    },
+    {
+      "id": 107,
+      "location": "Yelahanka",
+      "bhk": 3,
+      "sqft": 1329,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 79.07,
+      "price_per_sqft": 5950
+    },
+    {
+      "id": 108,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1784,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 80.41,
+      "price_per_sqft": 4507
+    },
+    {
+      "id": 109,
+      "location": "Whitefield",
+      "bhk": 2,
+      "sqft": 1025,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 70.91,
+      "price_per_sqft": 6918
+    },
+    {
+      "id": 110,
+      "location": "Yelahanka",
+      "bhk": 3,
+      "sqft": 2053,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 109.78,
+      "price_per_sqft": 5347
+    },
+    {
+      "id": 111,
+      "location": "Sarjapur Road",
+      "bhk": 4,
+      "sqft": 2197,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 122.32,
+      "price_per_sqft": 5568
+    },
+    {
+      "id": 112,
+      "location": "Sarjapur Road",
+      "bhk": 1,
+      "sqft": 451,
+      "bath": 1,
+      "society_type": "Apartment Complex",
+      "price": 28.01,
+      "price_per_sqft": 6211
+    },
+    {
+      "id": 113,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1811,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 114.07,
+      "price_per_sqft": 6299
+    },
+    {
+      "id": 114,
+      "location": "JP Nagar",
+      "bhk": 2,
+      "sqft": 1069,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 79.19,
+      "price_per_sqft": 7408
+    },
+    {
+      "id": 115,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1553,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 68.32,
+      "price_per_sqft": 4399
+    },
+    {
+      "id": 116,
+      "location": "Electronic City",
+      "bhk": 5,
+      "sqft": 2454,
+      "bath": 4,
+      "society_type": "Gated Community",
+      "price": 134.5,
+      "price_per_sqft": 5481
+    },
+    {
+      "id": 117,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 1547,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 117.65,
+      "price_per_sqft": 7605
+    },
+    {
+      "id": 118,
+      "location": "Bannerghatta Rd",
+      "bhk": 2,
+      "sqft": 1173,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 54.82,
+      "price_per_sqft": 4673
+    },
+    {
+      "id": 119,
+      "location": "Koramangala",
+      "bhk": 5,
+      "sqft": 2570,
+      "bath": 5,
+      "society_type": "Independent House",
+      "price": 221.33,
+      "price_per_sqft": 8612
+    },
+    {
+      "id": 120,
+      "location": "Koramangala",
+      "bhk": 5,
+      "sqft": 2613,
+      "bath": 5,
+      "society_type": "Apartment Complex",
+      "price": 243.39,
+      "price_per_sqft": 9315
+    },
+    {
+      "id": 121,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1488,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 117.45,
+      "price_per_sqft": 7893
+    },
+    {
+      "id": 122,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1112,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 91.67,
+      "price_per_sqft": 8244
+    },
+    {
+      "id": 123,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1198,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 86.18,
+      "price_per_sqft": 7194
+    },
+    {
+      "id": 124,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 1965,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 142.83,
+      "price_per_sqft": 7269
+    },
+    {
+      "id": 125,
+      "location": "JP Nagar",
+      "bhk": 2,
+      "sqft": 1132,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 90.0,
+      "price_per_sqft": 7951
+    },
+    {
+      "id": 126,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 964,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 47.02,
+      "price_per_sqft": 4878
+    },
+    {
+      "id": 127,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1970,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 108.71,
+      "price_per_sqft": 5518
+    },
+    {
+      "id": 128,
+      "location": "Electronic City",
+      "bhk": 2,
+      "sqft": 713,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 28.31,
+      "price_per_sqft": 3971
+    },
+    {
+      "id": 129,
+      "location": "Yelahanka",
+      "bhk": 2,
+      "sqft": 1067,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 59.55,
+      "price_per_sqft": 5581
+    },
+    {
+      "id": 130,
+      "location": "Yelahanka",
+      "bhk": 3,
+      "sqft": 1565,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 93.6,
+      "price_per_sqft": 5981
+    },
+    {
+      "id": 131,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1891,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 103.6,
+      "price_per_sqft": 5479
+    },
+    {
+      "id": 132,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1499,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 123.65,
+      "price_per_sqft": 8249
+    },
+    {
+      "id": 133,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1740,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 98.69,
+      "price_per_sqft": 5672
+    },
+    {
+      "id": 134,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 1092,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 91.94,
+      "price_per_sqft": 8419
+    },
+    {
+      "id": 135,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1043,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 50.91,
+      "price_per_sqft": 4881
+    },
+    {
+      "id": 136,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1422,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 90.93,
+      "price_per_sqft": 6395
+    },
+    {
+      "id": 137,
+      "location": "Whitefield",
+      "bhk": 4,
+      "sqft": 2509,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 167.56,
+      "price_per_sqft": 6678
+    },
+    {
+      "id": 138,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 1109,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 85.87,
+      "price_per_sqft": 7743
+    },
+    {
+      "id": 139,
+      "location": "Sarjapur Road",
+      "bhk": 5,
+      "sqft": 2490,
+      "bath": 5,
+      "society_type": "Gated Community",
+      "price": 131.74,
+      "price_per_sqft": 5291
+    },
+    {
+      "id": 140,
+      "location": "Jayanagar",
+      "bhk": 3,
+      "sqft": 2316,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 238.07,
+      "price_per_sqft": 10279
+    },
+    {
+      "id": 141,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 1118,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 90.43,
+      "price_per_sqft": 8089
+    },
+    {
+      "id": 142,
+      "location": "Jayanagar",
+      "bhk": 3,
+      "sqft": 2082,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 214.99,
+      "price_per_sqft": 10326
+    },
+    {
+      "id": 143,
+      "location": "Yelahanka",
+      "bhk": 2,
+      "sqft": 1045,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 50.58,
+      "price_per_sqft": 4840
+    },
+    {
+      "id": 144,
+      "location": "JP Nagar",
+      "bhk": 4,
+      "sqft": 2749,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 180.21,
+      "price_per_sqft": 6555
+    },
+    {
+      "id": 145,
+      "location": "BTM Layout",
+      "bhk": 2,
+      "sqft": 1318,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 107.2,
+      "price_per_sqft": 8134
+    },
+    {
+      "id": 146,
+      "location": "Malleshwaram",
+      "bhk": 3,
+      "sqft": 1364,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 135.42,
+      "price_per_sqft": 9928
+    },
+    {
+      "id": 147,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1112,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 104.93,
+      "price_per_sqft": 9436
+    },
+    {
+      "id": 148,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1802,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 73.78,
+      "price_per_sqft": 4094
+    },
+    {
+      "id": 149,
+      "location": "Sarjapur Road",
+      "bhk": 4,
+      "sqft": 2033,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 93.83,
+      "price_per_sqft": 4615
+    },
+    {
+      "id": 150,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1313,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 121.76,
+      "price_per_sqft": 9273
+    },
+    {
+      "id": 151,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 965,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 90.98,
+      "price_per_sqft": 9428
+    },
+    {
+      "id": 152,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1624,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 112.6,
+      "price_per_sqft": 6933
+    },
+    {
+      "id": 153,
+      "location": "Sarjapur Road",
+      "bhk": 4,
+      "sqft": 2148,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 132.57,
+      "price_per_sqft": 6172
+    },
+    {
+      "id": 154,
+      "location": "Koramangala",
+      "bhk": 3,
+      "sqft": 2041,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 197.79,
+      "price_per_sqft": 9691
+    },
+    {
+      "id": 155,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 1343,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 62.32,
+      "price_per_sqft": 4640
+    },
+    {
+      "id": 156,
+      "location": "BTM Layout",
+      "bhk": 1,
+      "sqft": 667,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 42.79,
+      "price_per_sqft": 6415
+    },
+    {
+      "id": 157,
+      "location": "Indiranagar",
+      "bhk": 4,
+      "sqft": 1839,
+      "bath": 4,
+      "society_type": "Builder Floor",
+      "price": 168.47,
+      "price_per_sqft": 9161
+    },
+    {
+      "id": 158,
+      "location": "Whitefield",
+      "bhk": 4,
+      "sqft": 2097,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 167.71,
+      "price_per_sqft": 7998
+    },
+    {
+      "id": 159,
+      "location": "Koramangala",
+      "bhk": 4,
+      "sqft": 2443,
+      "bath": 4,
+      "society_type": "Villa",
+      "price": 231.26,
+      "price_per_sqft": 9466
+    },
+    {
+      "id": 160,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1846,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 94.73,
+      "price_per_sqft": 5132
+    },
+    {
+      "id": 161,
+      "location": "Bannerghatta Rd",
+      "bhk": 3,
+      "sqft": 1900,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 83.65,
+      "price_per_sqft": 4403
+    },
+    {
+      "id": 162,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1859,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 81.62,
+      "price_per_sqft": 4391
+    },
+    {
+      "id": 163,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 1079,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 61.45,
+      "price_per_sqft": 5695
+    },
+    {
+      "id": 164,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1427,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 121.24,
+      "price_per_sqft": 8496
+    },
+    {
+      "id": 165,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1593,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 84.1,
+      "price_per_sqft": 5279
+    },
+    {
+      "id": 166,
+      "location": "Yelahanka",
+      "bhk": 2,
+      "sqft": 1075,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 62.83,
+      "price_per_sqft": 5845
+    },
+    {
+      "id": 167,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1600,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 88.59,
+      "price_per_sqft": 5537
+    },
+    {
+      "id": 168,
+      "location": "Whitefield",
+      "bhk": 4,
+      "sqft": 2495,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 165.74,
+      "price_per_sqft": 6643
+    },
+    {
+      "id": 169,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 1416,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 121.89,
+      "price_per_sqft": 8608
+    },
+    {
+      "id": 170,
+      "location": "Malleshwaram",
+      "bhk": 3,
+      "sqft": 1520,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 136.08,
+      "price_per_sqft": 8953
+    },
+    {
+      "id": 171,
+      "location": "JP Nagar",
+      "bhk": 2,
+      "sqft": 811,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 63.39,
+      "price_per_sqft": 7816
+    },
+    {
+      "id": 172,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1731,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 117.61,
+      "price_per_sqft": 6794
+    },
+    {
+      "id": 173,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 1407,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 83.83,
+      "price_per_sqft": 5958
+    },
+    {
+      "id": 174,
+      "location": "Jayanagar",
+      "bhk": 2,
+      "sqft": 971,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 106.69,
+      "price_per_sqft": 10988
+    },
+    {
+      "id": 175,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1783,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 95.79,
+      "price_per_sqft": 5372
+    },
+    {
+      "id": 176,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1107,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 109.4,
+      "price_per_sqft": 9883
+    },
+    {
+      "id": 177,
+      "location": "Jayanagar",
+      "bhk": 2,
+      "sqft": 1121,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 100.41,
+      "price_per_sqft": 8957
+    },
+    {
+      "id": 178,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1068,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 74.15,
+      "price_per_sqft": 6943
+    },
+    {
+      "id": 179,
+      "location": "Koramangala",
+      "bhk": 3,
+      "sqft": 1435,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 106.04,
+      "price_per_sqft": 7390
+    },
+    {
+      "id": 180,
+      "location": "Whitefield",
+      "bhk": 2,
+      "sqft": 1011,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 73.76,
+      "price_per_sqft": 7296
+    },
+    {
+      "id": 181,
+      "location": "Electronic City",
+      "bhk": 1,
+      "sqft": 559,
+      "bath": 1,
+      "society_type": "Builder Floor",
+      "price": 27.15,
+      "price_per_sqft": 4857
+    },
+    {
+      "id": 182,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 1530,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 126.73,
+      "price_per_sqft": 8283
+    },
+    {
+      "id": 183,
+      "location": "Whitefield",
+      "bhk": 4,
+      "sqft": 2511,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 143.5,
+      "price_per_sqft": 5715
+    },
+    {
+      "id": 184,
+      "location": "Koramangala",
+      "bhk": 1,
+      "sqft": 480,
+      "bath": 1,
+      "society_type": "Independent House",
+      "price": 37.28,
+      "price_per_sqft": 7767
+    },
+    {
+      "id": 185,
+      "location": "Rajajinagar",
+      "bhk": 4,
+      "sqft": 2765,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 223.19,
+      "price_per_sqft": 8072
+    },
+    {
+      "id": 186,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 1282,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 65.37,
+      "price_per_sqft": 5099
+    },
+    {
+      "id": 187,
+      "location": "JP Nagar",
+      "bhk": 2,
+      "sqft": 772,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 50.04,
+      "price_per_sqft": 6482
+    },
+    {
+      "id": 188,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 1098,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 82.74,
+      "price_per_sqft": 7536
+    },
+    {
+      "id": 189,
+      "location": "Indiranagar",
+      "bhk": 3,
+      "sqft": 1278,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 111.54,
+      "price_per_sqft": 8728
+    },
+    {
+      "id": 190,
+      "location": "Hebbal",
+      "bhk": 5,
+      "sqft": 2824,
+      "bath": 4,
+      "society_type": "Apartment Complex",
+      "price": 236.23,
+      "price_per_sqft": 8365
+    },
+    {
+      "id": 191,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1389,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 61.1,
+      "price_per_sqft": 4399
+    },
+    {
+      "id": 192,
+      "location": "Marathahalli",
+      "bhk": 1,
+      "sqft": 455,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 29.18,
+      "price_per_sqft": 6413
+    },
+    {
+      "id": 193,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1383,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 89.17,
+      "price_per_sqft": 6448
+    },
+    {
+      "id": 194,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1750,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 105.98,
+      "price_per_sqft": 6056
+    },
+    {
+      "id": 195,
+      "location": "BTM Layout",
+      "bhk": 2,
+      "sqft": 1092,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 68.05,
+      "price_per_sqft": 6232
+    },
+    {
+      "id": 196,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1084,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 63.75,
+      "price_per_sqft": 5881
+    },
+    {
+      "id": 197,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1571,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 100.73,
+      "price_per_sqft": 6412
+    },
+    {
+      "id": 198,
+      "location": "Malleshwaram",
+      "bhk": 2,
+      "sqft": 1243,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 105.1,
+      "price_per_sqft": 8455
+    },
+    {
+      "id": 199,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1428,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 100.79,
+      "price_per_sqft": 7058
+    },
+    {
+      "id": 200,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 1882,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 159.57,
+      "price_per_sqft": 8479
+    },
+    {
+      "id": 201,
+      "location": "JP Nagar",
+      "bhk": 1,
+      "sqft": 488,
+      "bath": 1,
+      "society_type": "Apartment Complex",
+      "price": 39.84,
+      "price_per_sqft": 8164
+    },
+    {
+      "id": 202,
+      "location": "BTM Layout",
+      "bhk": 2,
+      "sqft": 1486,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 121.34,
+      "price_per_sqft": 8166
+    },
+    {
+      "id": 203,
+      "location": "Rajajinagar",
+      "bhk": 4,
+      "sqft": 2521,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 160.4,
+      "price_per_sqft": 6363
+    },
+    {
+      "id": 204,
+      "location": "Indiranagar",
+      "bhk": 3,
+      "sqft": 1731,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 171.23,
+      "price_per_sqft": 9892
+    },
+    {
+      "id": 205,
+      "location": "Whitefield",
+      "bhk": 2,
+      "sqft": 1039,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 55.96,
+      "price_per_sqft": 5386
+    },
+    {
+      "id": 206,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 704,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 65.15,
+      "price_per_sqft": 9254
+    },
+    {
+      "id": 207,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1633,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 106.87,
+      "price_per_sqft": 6544
+    },
+    {
+      "id": 208,
+      "location": "Rajajinagar",
+      "bhk": 2,
+      "sqft": 1273,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 86.17,
+      "price_per_sqft": 6769
+    },
+    {
+      "id": 209,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1296,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 66.73,
+      "price_per_sqft": 5149
+    },
+    {
+      "id": 210,
+      "location": "Jayanagar",
+      "bhk": 2,
+      "sqft": 862,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 64.84,
+      "price_per_sqft": 7522
+    },
+    {
+      "id": 211,
+      "location": "Jayanagar",
+      "bhk": 4,
+      "sqft": 1963,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 160.41,
+      "price_per_sqft": 8172
+    },
+    {
+      "id": 212,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 1201,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 120.56,
+      "price_per_sqft": 10038
+    },
+    {
+      "id": 213,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1238,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 127.91,
+      "price_per_sqft": 10332
+    },
+    {
+      "id": 214,
+      "location": "Whitefield",
+      "bhk": 1,
+      "sqft": 451,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 26.01,
+      "price_per_sqft": 5767
+    },
+    {
+      "id": 215,
+      "location": "JP Nagar",
+      "bhk": 2,
+      "sqft": 1087,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 73.04,
+      "price_per_sqft": 6719
+    },
+    {
+      "id": 216,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 1251,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 71.1,
+      "price_per_sqft": 5683
+    },
+    {
+      "id": 217,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1676,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 91.03,
+      "price_per_sqft": 5431
+    },
+    {
+      "id": 218,
+      "location": "JP Nagar",
+      "bhk": 2,
+      "sqft": 1128,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 75.53,
+      "price_per_sqft": 6696
+    },
+    {
+      "id": 219,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 896,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 48.94,
+      "price_per_sqft": 5462
+    },
+    {
+      "id": 220,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1743,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 65.59,
+      "price_per_sqft": 3763
+    },
+    {
+      "id": 221,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 998,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 79.34,
+      "price_per_sqft": 7950
+    },
+    {
+      "id": 222,
+      "location": "Rajajinagar",
+      "bhk": 1,
+      "sqft": 657,
+      "bath": 1,
+      "society_type": "Apartment Complex",
+      "price": 41.88,
+      "price_per_sqft": 6374
+    },
+    {
+      "id": 223,
+      "location": "Jayanagar",
+      "bhk": 2,
+      "sqft": 1060,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 90.59,
+      "price_per_sqft": 8546
+    },
+    {
+      "id": 224,
+      "location": "HSR Layout",
+      "bhk": 4,
+      "sqft": 2539,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 261.45,
+      "price_per_sqft": 10297
+    },
+    {
+      "id": 225,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 1470,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 109.21,
+      "price_per_sqft": 7429
+    },
+    {
+      "id": 226,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1831,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 101.64,
+      "price_per_sqft": 5551
+    },
+    {
+      "id": 227,
+      "location": "Marathahalli",
+      "bhk": 5,
+      "sqft": 2941,
+      "bath": 4,
+      "society_type": "Villa",
+      "price": 149.19,
+      "price_per_sqft": 5073
+    },
+    {
+      "id": 228,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1861,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 119.43,
+      "price_per_sqft": 6418
+    },
+    {
+      "id": 229,
+      "location": "Yelahanka",
+      "bhk": 4,
+      "sqft": 1983,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 113.06,
+      "price_per_sqft": 5701
+    },
+    {
+      "id": 230,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1007,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 78.11,
+      "price_per_sqft": 7757
+    },
+    {
+      "id": 231,
+      "location": "Koramangala",
+      "bhk": 3,
+      "sqft": 1692,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 144.63,
+      "price_per_sqft": 8548
+    },
+    {
+      "id": 232,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1617,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 62.84,
+      "price_per_sqft": 3886
+    },
+    {
+      "id": 233,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1416,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 62.95,
+      "price_per_sqft": 4446
+    },
+    {
+      "id": 234,
+      "location": "Whitefield",
+      "bhk": 2,
+      "sqft": 1031,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 59.59,
+      "price_per_sqft": 5780
+    },
+    {
+      "id": 235,
+      "location": "Bannerghatta Rd",
+      "bhk": 3,
+      "sqft": 1752,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 106.21,
+      "price_per_sqft": 6062
+    },
+    {
+      "id": 236,
+      "location": "Koramangala",
+      "bhk": 1,
+      "sqft": 667,
+      "bath": 1,
+      "society_type": "Gated Community",
+      "price": 71.75,
+      "price_per_sqft": 10757
+    },
+    {
+      "id": 237,
+      "location": "Rajajinagar",
+      "bhk": 5,
+      "sqft": 3391,
+      "bath": 4,
+      "society_type": "Villa",
+      "price": 203.29,
+      "price_per_sqft": 5995
+    },
+    {
+      "id": 238,
+      "location": "Malleshwaram",
+      "bhk": 3,
+      "sqft": 1649,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 132.93,
+      "price_per_sqft": 8061
+    },
+    {
+      "id": 239,
+      "location": "HSR Layout",
+      "bhk": 5,
+      "sqft": 2876,
+      "bath": 4,
+      "society_type": "Villa",
+      "price": 187.07,
+      "price_per_sqft": 6505
+    },
+    {
+      "id": 240,
+      "location": "Marathahalli",
+      "bhk": 5,
+      "sqft": 2516,
+      "bath": 5,
+      "society_type": "Villa",
+      "price": 158.19,
+      "price_per_sqft": 6287
+    },
+    {
+      "id": 241,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1435,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 90.14,
+      "price_per_sqft": 6282
+    },
+    {
+      "id": 242,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 1712,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 114.1,
+      "price_per_sqft": 6665
+    },
+    {
+      "id": 243,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1286,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 114.69,
+      "price_per_sqft": 8918
+    },
+    {
+      "id": 244,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 1084,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 82.93,
+      "price_per_sqft": 7650
+    },
+    {
+      "id": 245,
+      "location": "Jayanagar",
+      "bhk": 4,
+      "sqft": 2238,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 176.19,
+      "price_per_sqft": 7873
+    },
+    {
+      "id": 246,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 2020,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 151.64,
+      "price_per_sqft": 7507
+    },
+    {
+      "id": 247,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 1315,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 73.44,
+      "price_per_sqft": 5585
+    },
+    {
+      "id": 248,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1396,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 75.23,
+      "price_per_sqft": 5389
+    },
+    {
+      "id": 249,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1342,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 81.8,
+      "price_per_sqft": 6095
+    },
+    {
+      "id": 250,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 1684,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 134.59,
+      "price_per_sqft": 7992
+    },
+    {
+      "id": 251,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1773,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 115.88,
+      "price_per_sqft": 6536
+    },
+    {
+      "id": 252,
+      "location": "BTM Layout",
+      "bhk": 2,
+      "sqft": 1329,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 94.51,
+      "price_per_sqft": 7111
+    },
+    {
+      "id": 253,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 1120,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 75.96,
+      "price_per_sqft": 6782
+    },
+    {
+      "id": 254,
+      "location": "HSR Layout",
+      "bhk": 4,
+      "sqft": 2384,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 233.3,
+      "price_per_sqft": 9786
+    },
+    {
+      "id": 255,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 1299,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 125.29,
+      "price_per_sqft": 9645
+    },
+    {
+      "id": 256,
+      "location": "JP Nagar",
+      "bhk": 5,
+      "sqft": 2788,
+      "bath": 5,
+      "society_type": "Villa",
+      "price": 206.89,
+      "price_per_sqft": 7421
+    },
+    {
+      "id": 257,
+      "location": "JP Nagar",
+      "bhk": 4,
+      "sqft": 2035,
+      "bath": 4,
+      "society_type": "Apartment Complex",
+      "price": 107.12,
+      "price_per_sqft": 5264
+    },
+    {
+      "id": 258,
+      "location": "Malleshwaram",
+      "bhk": 3,
+      "sqft": 1456,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 115.75,
+      "price_per_sqft": 7950
+    },
+    {
+      "id": 259,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1082,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 70.31,
+      "price_per_sqft": 6498
+    },
+    {
+      "id": 260,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1273,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 94.74,
+      "price_per_sqft": 7442
+    },
+    {
+      "id": 261,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1253,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 75.1,
+      "price_per_sqft": 5994
+    },
+    {
+      "id": 262,
+      "location": "Yelahanka",
+      "bhk": 3,
+      "sqft": 1936,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 94.8,
+      "price_per_sqft": 4897
+    },
+    {
+      "id": 263,
+      "location": "Koramangala",
+      "bhk": 4,
+      "sqft": 2106,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 189.29,
+      "price_per_sqft": 8988
+    },
+    {
+      "id": 264,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1897,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 136.32,
+      "price_per_sqft": 7186
+    },
+    {
+      "id": 265,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1995,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 91.61,
+      "price_per_sqft": 4592
+    },
+    {
+      "id": 266,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1639,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 112.07,
+      "price_per_sqft": 6838
+    },
+    {
+      "id": 267,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1605,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 94.39,
+      "price_per_sqft": 5881
+    },
+    {
+      "id": 268,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1272,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 65.14,
+      "price_per_sqft": 5121
+    },
+    {
+      "id": 269,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 900,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 56.48,
+      "price_per_sqft": 6276
+    },
+    {
+      "id": 270,
+      "location": "Yelahanka",
+      "bhk": 3,
+      "sqft": 1676,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 77.04,
+      "price_per_sqft": 4597
+    },
+    {
+      "id": 271,
+      "location": "Electronic City",
+      "bhk": 5,
+      "sqft": 2322,
+      "bath": 4,
+      "society_type": "Villa",
+      "price": 100.33,
+      "price_per_sqft": 4321
+    },
+    {
+      "id": 272,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1169,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 66.82,
+      "price_per_sqft": 5716
+    },
+    {
+      "id": 273,
+      "location": "Bannerghatta Rd",
+      "bhk": 3,
+      "sqft": 1578,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 82.61,
+      "price_per_sqft": 5235
+    },
+    {
+      "id": 274,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1421,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 106.2,
+      "price_per_sqft": 7474
+    },
+    {
+      "id": 275,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1630,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 86.93,
+      "price_per_sqft": 5333
+    },
+    {
+      "id": 276,
+      "location": "Bannerghatta Rd",
+      "bhk": 2,
+      "sqft": 1247,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 62.02,
+      "price_per_sqft": 4974
+    },
+    {
+      "id": 277,
+      "location": "Koramangala",
+      "bhk": 3,
+      "sqft": 1527,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 142.67,
+      "price_per_sqft": 9343
+    },
+    {
+      "id": 278,
+      "location": "Whitefield",
+      "bhk": 2,
+      "sqft": 1058,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 59.81,
+      "price_per_sqft": 5653
+    },
+    {
+      "id": 279,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1901,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 115.0,
+      "price_per_sqft": 6049
+    },
+    {
+      "id": 280,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 1574,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 87.06,
+      "price_per_sqft": 5531
+    },
+    {
+      "id": 281,
+      "location": "Jayanagar",
+      "bhk": 2,
+      "sqft": 1193,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 141.36,
+      "price_per_sqft": 11849
+    },
+    {
+      "id": 282,
+      "location": "Indiranagar",
+      "bhk": 3,
+      "sqft": 1579,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 174.97,
+      "price_per_sqft": 11081
+    },
+    {
+      "id": 283,
+      "location": "Sarjapur Road",
+      "bhk": 4,
+      "sqft": 2060,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 116.67,
+      "price_per_sqft": 5664
+    },
+    {
+      "id": 284,
+      "location": "Malleshwaram",
+      "bhk": 3,
+      "sqft": 1907,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 188.92,
+      "price_per_sqft": 9907
+    },
+    {
+      "id": 285,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 1896,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 143.71,
+      "price_per_sqft": 7580
+    },
+    {
+      "id": 286,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1699,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 114.89,
+      "price_per_sqft": 6762
+    },
+    {
+      "id": 287,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 1301,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 61.64,
+      "price_per_sqft": 4738
+    },
+    {
+      "id": 288,
+      "location": "Bannerghatta Rd",
+      "bhk": 5,
+      "sqft": 2747,
+      "bath": 4,
+      "society_type": "Villa",
+      "price": 166.43,
+      "price_per_sqft": 6059
+    },
+    {
+      "id": 289,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 1791,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 114.59,
+      "price_per_sqft": 6398
+    },
+    {
+      "id": 290,
+      "location": "Yelahanka",
+      "bhk": 3,
+      "sqft": 1725,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 86.69,
+      "price_per_sqft": 5026
+    },
+    {
+      "id": 291,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1911,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 121.15,
+      "price_per_sqft": 6340
+    },
+    {
+      "id": 292,
+      "location": "Rajajinagar",
+      "bhk": 4,
+      "sqft": 2218,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 196.66,
+      "price_per_sqft": 8867
+    },
+    {
+      "id": 293,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1333,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 81.32,
+      "price_per_sqft": 6101
+    },
+    {
+      "id": 294,
+      "location": "Indiranagar",
+      "bhk": 3,
+      "sqft": 2088,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 194.49,
+      "price_per_sqft": 9315
+    },
+    {
+      "id": 295,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 1167,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 92.43,
+      "price_per_sqft": 7920
+    },
+    {
+      "id": 296,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1716,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 90.89,
+      "price_per_sqft": 5297
+    },
+    {
+      "id": 297,
+      "location": "Marathahalli",
+      "bhk": 4,
+      "sqft": 2228,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 133.4,
+      "price_per_sqft": 5987
+    },
+    {
+      "id": 298,
+      "location": "BTM Layout",
+      "bhk": 4,
+      "sqft": 1819,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 165.2,
+      "price_per_sqft": 9082
+    },
+    {
+      "id": 299,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1745,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 107.79,
+      "price_per_sqft": 6177
+    },
+    {
+      "id": 300,
+      "location": "Marathahalli",
+      "bhk": 4,
+      "sqft": 1358,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 72.66,
+      "price_per_sqft": 5351
+    },
+    {
+      "id": 301,
+      "location": "Koramangala",
+      "bhk": 4,
+      "sqft": 2979,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 263.9,
+      "price_per_sqft": 8859
+    },
+    {
+      "id": 302,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 2191,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 175.77,
+      "price_per_sqft": 8022
+    },
+    {
+      "id": 303,
+      "location": "JP Nagar",
+      "bhk": 4,
+      "sqft": 2244,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 139.17,
+      "price_per_sqft": 6202
+    },
+    {
+      "id": 304,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1901,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 123.48,
+      "price_per_sqft": 6496
+    },
+    {
+      "id": 305,
+      "location": "HSR Layout",
+      "bhk": 1,
+      "sqft": 487,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 39.71,
+      "price_per_sqft": 8154
+    },
+    {
+      "id": 306,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 1023,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 66.64,
+      "price_per_sqft": 6514
+    },
+    {
+      "id": 307,
+      "location": "JP Nagar",
+      "bhk": 2,
+      "sqft": 1224,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 87.58,
+      "price_per_sqft": 7155
+    },
+    {
+      "id": 308,
+      "location": "HSR Layout",
+      "bhk": 4,
+      "sqft": 1764,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 134.34,
+      "price_per_sqft": 7616
+    },
+    {
+      "id": 309,
+      "location": "Whitefield",
+      "bhk": 4,
+      "sqft": 2752,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 171.58,
+      "price_per_sqft": 6235
+    },
+    {
+      "id": 310,
+      "location": "BTM Layout",
+      "bhk": 4,
+      "sqft": 1756,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 107.98,
+      "price_per_sqft": 6149
+    },
+    {
+      "id": 311,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 1200,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 80.14,
+      "price_per_sqft": 6678
+    },
+    {
+      "id": 312,
+      "location": "Rajajinagar",
+      "bhk": 4,
+      "sqft": 2603,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 190.53,
+      "price_per_sqft": 7320
+    },
+    {
+      "id": 313,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1186,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 115.94,
+      "price_per_sqft": 9776
+    },
+    {
+      "id": 314,
+      "location": "Whitefield",
+      "bhk": 2,
+      "sqft": 1340,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 82.0,
+      "price_per_sqft": 6119
+    },
+    {
+      "id": 315,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 1600,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 152.97,
+      "price_per_sqft": 9561
+    },
+    {
+      "id": 316,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 1021,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 113.71,
+      "price_per_sqft": 11137
+    },
+    {
+      "id": 317,
+      "location": "Yelahanka",
+      "bhk": 3,
+      "sqft": 1538,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 89.55,
+      "price_per_sqft": 5822
+    },
+    {
+      "id": 318,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1191,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 86.85,
+      "price_per_sqft": 7292
+    },
+    {
+      "id": 319,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 1695,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 134.37,
+      "price_per_sqft": 7927
+    },
+    {
+      "id": 320,
+      "location": "Malleshwaram",
+      "bhk": 3,
+      "sqft": 1469,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 123.56,
+      "price_per_sqft": 8411
+    },
+    {
+      "id": 321,
+      "location": "Yelahanka",
+      "bhk": 2,
+      "sqft": 1158,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 64.02,
+      "price_per_sqft": 5528
+    },
+    {
+      "id": 322,
+      "location": "HSR Layout",
+      "bhk": 4,
+      "sqft": 2458,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 205.05,
+      "price_per_sqft": 8342
+    },
+    {
+      "id": 323,
+      "location": "Indiranagar",
+      "bhk": 3,
+      "sqft": 1146,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 122.82,
+      "price_per_sqft": 10717
+    },
+    {
+      "id": 324,
+      "location": "Whitefield",
+      "bhk": 4,
+      "sqft": 2292,
+      "bath": 4,
+      "society_type": "Apartment Complex",
+      "price": 108.85,
+      "price_per_sqft": 4749
+    },
+    {
+      "id": 325,
+      "location": "Malleshwaram",
+      "bhk": 2,
+      "sqft": 1114,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 88.61,
+      "price_per_sqft": 7954
+    },
+    {
+      "id": 326,
+      "location": "Jayanagar",
+      "bhk": 3,
+      "sqft": 1648,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 132.86,
+      "price_per_sqft": 8062
+    },
+    {
+      "id": 327,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1487,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 100.98,
+      "price_per_sqft": 6791
+    },
+    {
+      "id": 328,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1090,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 91.86,
+      "price_per_sqft": 8428
+    },
+    {
+      "id": 329,
+      "location": "Rajajinagar",
+      "bhk": 2,
+      "sqft": 996,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 77.71,
+      "price_per_sqft": 7802
+    },
+    {
+      "id": 330,
+      "location": "Electronic City",
+      "bhk": 4,
+      "sqft": 2426,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 134.25,
+      "price_per_sqft": 5534
+    },
+    {
+      "id": 331,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1068,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 111.72,
+      "price_per_sqft": 10461
+    },
+    {
+      "id": 332,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1102,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 98.82,
+      "price_per_sqft": 8967
+    },
+    {
+      "id": 333,
+      "location": "Indiranagar",
+      "bhk": 4,
+      "sqft": 2516,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 302.86,
+      "price_per_sqft": 12037
+    },
+    {
+      "id": 334,
+      "location": "Jayanagar",
+      "bhk": 3,
+      "sqft": 1502,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 130.21,
+      "price_per_sqft": 8669
+    },
+    {
+      "id": 335,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1685,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 137.94,
+      "price_per_sqft": 8186
+    },
+    {
+      "id": 336,
+      "location": "HSR Layout",
+      "bhk": 4,
+      "sqft": 1734,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 152.18,
+      "price_per_sqft": 8776
+    },
+    {
+      "id": 337,
+      "location": "Bannerghatta Rd",
+      "bhk": 2,
+      "sqft": 1376,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 83.18,
+      "price_per_sqft": 6045
+    },
+    {
+      "id": 338,
+      "location": "Marathahalli",
+      "bhk": 4,
+      "sqft": 2202,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 131.25,
+      "price_per_sqft": 5960
+    },
+    {
+      "id": 339,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1868,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 102.83,
+      "price_per_sqft": 5505
+    },
+    {
+      "id": 340,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1715,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 84.61,
+      "price_per_sqft": 4934
+    },
+    {
+      "id": 341,
+      "location": "Rajajinagar",
+      "bhk": 3,
+      "sqft": 1800,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 144.59,
+      "price_per_sqft": 8033
+    },
+    {
+      "id": 342,
+      "location": "Electronic City",
+      "bhk": 2,
+      "sqft": 1165,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 72.53,
+      "price_per_sqft": 6226
+    },
+    {
+      "id": 343,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 934,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 76.07,
+      "price_per_sqft": 8145
+    },
+    {
+      "id": 344,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1808,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 126.01,
+      "price_per_sqft": 6970
+    },
+    {
+      "id": 345,
+      "location": "Electronic City",
+      "bhk": 2,
+      "sqft": 1402,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 72.18,
+      "price_per_sqft": 5148
+    },
+    {
+      "id": 346,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 917,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 89.06,
+      "price_per_sqft": 9712
+    },
+    {
+      "id": 347,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 1150,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 107.09,
+      "price_per_sqft": 9312
+    },
+    {
+      "id": 348,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 971,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 75.62,
+      "price_per_sqft": 7788
+    },
+    {
+      "id": 349,
+      "location": "Electronic City",
+      "bhk": 4,
+      "sqft": 1924,
+      "bath": 4,
+      "society_type": "Villa",
+      "price": 101.66,
+      "price_per_sqft": 5284
+    },
+    {
+      "id": 350,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1773,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 95.91,
+      "price_per_sqft": 5409
+    },
+    {
+      "id": 351,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1366,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 109.07,
+      "price_per_sqft": 7985
+    },
+    {
+      "id": 352,
+      "location": "Electronic City",
+      "bhk": 4,
+      "sqft": 2263,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 118.4,
+      "price_per_sqft": 5232
+    },
+    {
+      "id": 353,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1834,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 133.38,
+      "price_per_sqft": 7273
+    },
+    {
+      "id": 354,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1081,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 71.74,
+      "price_per_sqft": 6636
+    },
+    {
+      "id": 355,
+      "location": "Bannerghatta Rd",
+      "bhk": 1,
+      "sqft": 651,
+      "bath": 1,
+      "society_type": "Independent House",
+      "price": 37.72,
+      "price_per_sqft": 5794
+    },
+    {
+      "id": 356,
+      "location": "Sarjapur Road",
+      "bhk": 3,
+      "sqft": 1663,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 108.51,
+      "price_per_sqft": 6525
+    },
+    {
+      "id": 357,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1147,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 72.34,
+      "price_per_sqft": 6307
+    },
+    {
+      "id": 358,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1331,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 110.35,
+      "price_per_sqft": 8291
+    },
+    {
+      "id": 359,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1166,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 100.7,
+      "price_per_sqft": 8636
+    },
+    {
+      "id": 360,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 2071,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 94.57,
+      "price_per_sqft": 4566
+    },
+    {
+      "id": 361,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1527,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 98.94,
+      "price_per_sqft": 6479
+    },
+    {
+      "id": 362,
+      "location": "Electronic City",
+      "bhk": 2,
+      "sqft": 1465,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 74.59,
+      "price_per_sqft": 5091
+    },
+    {
+      "id": 363,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1594,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 69.39,
+      "price_per_sqft": 4353
+    },
+    {
+      "id": 364,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1242,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 93.87,
+      "price_per_sqft": 7558
+    },
+    {
+      "id": 365,
+      "location": "Sarjapur Road",
+      "bhk": 5,
+      "sqft": 2846,
+      "bath": 4,
+      "society_type": "Independent House",
+      "price": 158.86,
+      "price_per_sqft": 5582
+    },
+    {
+      "id": 366,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1922,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 124.4,
+      "price_per_sqft": 6472
+    },
+    {
+      "id": 367,
+      "location": "Yelahanka",
+      "bhk": 2,
+      "sqft": 1124,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 65.09,
+      "price_per_sqft": 5791
+    },
+    {
+      "id": 368,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 829,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 64.99,
+      "price_per_sqft": 7840
+    },
+    {
+      "id": 369,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1409,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 77.26,
+      "price_per_sqft": 5483
+    },
+    {
+      "id": 370,
+      "location": "Sarjapur Road",
+      "bhk": 4,
+      "sqft": 1988,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 121.41,
+      "price_per_sqft": 6107
+    },
+    {
+      "id": 371,
+      "location": "Whitefield",
+      "bhk": 2,
+      "sqft": 1220,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 77.2,
+      "price_per_sqft": 6328
+    },
+    {
+      "id": 372,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 1212,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 66.11,
+      "price_per_sqft": 5455
+    },
+    {
+      "id": 373,
+      "location": "Yelahanka",
+      "bhk": 3,
+      "sqft": 1985,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 91.51,
+      "price_per_sqft": 4610
+    },
+    {
+      "id": 374,
+      "location": "Sarjapur Road",
+      "bhk": 4,
+      "sqft": 2239,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 147.55,
+      "price_per_sqft": 6590
+    },
+    {
+      "id": 375,
+      "location": "BTM Layout",
+      "bhk": 3,
+      "sqft": 1315,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 98.86,
+      "price_per_sqft": 7518
+    },
+    {
+      "id": 376,
+      "location": "Whitefield",
+      "bhk": 1,
+      "sqft": 563,
+      "bath": 1,
+      "society_type": "Builder Floor",
+      "price": 33.86,
+      "price_per_sqft": 6014
+    },
+    {
+      "id": 377,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1301,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 105.96,
+      "price_per_sqft": 8145
+    },
+    {
+      "id": 378,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1514,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 127.41,
+      "price_per_sqft": 8415
+    },
+    {
+      "id": 379,
+      "location": "Sarjapur Road",
+      "bhk": 5,
+      "sqft": 3402,
+      "bath": 4,
+      "society_type": "Independent House",
+      "price": 196.03,
+      "price_per_sqft": 5762
+    },
+    {
+      "id": 380,
+      "location": "HSR Layout",
+      "bhk": 4,
+      "sqft": 2601,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 226.79,
+      "price_per_sqft": 8719
+    },
+    {
+      "id": 381,
+      "location": "Indiranagar",
+      "bhk": 3,
+      "sqft": 1502,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 139.41,
+      "price_per_sqft": 9282
+    },
+    {
+      "id": 382,
+      "location": "Bannerghatta Rd",
+      "bhk": 4,
+      "sqft": 1650,
+      "bath": 3,
+      "society_type": "Builder Floor",
+      "price": 106.36,
+      "price_per_sqft": 6446
+    },
+    {
+      "id": 383,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1082,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 79.06,
+      "price_per_sqft": 7307
+    },
+    {
+      "id": 384,
+      "location": "Koramangala",
+      "bhk": 3,
+      "sqft": 1489,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 150.51,
+      "price_per_sqft": 10108
+    },
+    {
+      "id": 385,
+      "location": "Yelahanka",
+      "bhk": 2,
+      "sqft": 1205,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 71.64,
+      "price_per_sqft": 5945
+    },
+    {
+      "id": 386,
+      "location": "Koramangala",
+      "bhk": 3,
+      "sqft": 1848,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 145.36,
+      "price_per_sqft": 7866
+    },
+    {
+      "id": 387,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1512,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 98.29,
+      "price_per_sqft": 6501
+    },
+    {
+      "id": 388,
+      "location": "Malleshwaram",
+      "bhk": 4,
+      "sqft": 1623,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 161.66,
+      "price_per_sqft": 9961
+    },
+    {
+      "id": 389,
+      "location": "Malleshwaram",
+      "bhk": 3,
+      "sqft": 1175,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 103.61,
+      "price_per_sqft": 8818
+    },
+    {
+      "id": 390,
+      "location": "Electronic City",
+      "bhk": 3,
+      "sqft": 2057,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 106.3,
+      "price_per_sqft": 5168
+    },
+    {
+      "id": 391,
+      "location": "Whitefield",
+      "bhk": 3,
+      "sqft": 1702,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 110.72,
+      "price_per_sqft": 6505
+    },
+    {
+      "id": 392,
+      "location": "Indiranagar",
+      "bhk": 3,
+      "sqft": 1642,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 190.15,
+      "price_per_sqft": 11580
+    },
+    {
+      "id": 393,
+      "location": "Koramangala",
+      "bhk": 2,
+      "sqft": 1325,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 93.7,
+      "price_per_sqft": 7072
+    },
+    {
+      "id": 394,
+      "location": "Yelahanka",
+      "bhk": 3,
+      "sqft": 1855,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 100.73,
+      "price_per_sqft": 5430
+    },
+    {
+      "id": 395,
+      "location": "Indiranagar",
+      "bhk": 1,
+      "sqft": 479,
+      "bath": 1,
+      "society_type": "Gated Community",
+      "price": 35.74,
+      "price_per_sqft": 7461
+    },
+    {
+      "id": 396,
+      "location": "BTM Layout",
+      "bhk": 2,
+      "sqft": 1012,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 75.28,
+      "price_per_sqft": 7439
+    },
+    {
+      "id": 397,
+      "location": "Yelahanka",
+      "bhk": 2,
+      "sqft": 992,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 52.33,
+      "price_per_sqft": 5275
+    },
+    {
+      "id": 398,
+      "location": "Hebbal",
+      "bhk": 3,
+      "sqft": 2136,
+      "bath": 3,
+      "society_type": "Apartment Complex",
+      "price": 169.22,
+      "price_per_sqft": 7922
+    },
+    {
+      "id": 399,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1584,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 92.33,
+      "price_per_sqft": 5829
+    },
+    {
+      "id": 400,
+      "location": "Whitefield",
+      "bhk": 2,
+      "sqft": 1053,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 73.79,
+      "price_per_sqft": 7008
+    },
+    {
+      "id": 401,
+      "location": "Electronic City",
+      "bhk": 2,
+      "sqft": 1108,
+      "bath": 2,
+      "society_type": "Villa",
+      "price": 52.79,
+      "price_per_sqft": 4764
+    },
+    {
+      "id": 402,
+      "location": "Bannerghatta Rd",
+      "bhk": 3,
+      "sqft": 1779,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 107.4,
+      "price_per_sqft": 6037
+    },
+    {
+      "id": 403,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1657,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 117.83,
+      "price_per_sqft": 7111
+    },
+    {
+      "id": 404,
+      "location": "Hebbal",
+      "bhk": 1,
+      "sqft": 585,
+      "bath": 1,
+      "society_type": "Apartment Complex",
+      "price": 55.43,
+      "price_per_sqft": 9475
+    },
+    {
+      "id": 405,
+      "location": "Electronic City",
+      "bhk": 4,
+      "sqft": 1886,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 105.93,
+      "price_per_sqft": 5617
+    },
+    {
+      "id": 406,
+      "location": "Whitefield",
+      "bhk": 1,
+      "sqft": 607,
+      "bath": 1,
+      "society_type": "Independent House",
+      "price": 35.01,
+      "price_per_sqft": 5768
+    },
+    {
+      "id": 407,
+      "location": "JP Nagar",
+      "bhk": 3,
+      "sqft": 1431,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 85.59,
+      "price_per_sqft": 5981
+    },
+    {
+      "id": 408,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 1118,
+      "bath": 2,
+      "society_type": "Apartment Complex",
+      "price": 57.43,
+      "price_per_sqft": 5137
+    },
+    {
+      "id": 409,
+      "location": "Sarjapur Road",
+      "bhk": 2,
+      "sqft": 918,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 53.48,
+      "price_per_sqft": 5826
+    },
+    {
+      "id": 410,
+      "location": "Yelahanka",
+      "bhk": 4,
+      "sqft": 1786,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 91.06,
+      "price_per_sqft": 5099
+    },
+    {
+      "id": 411,
+      "location": "Marathahalli",
+      "bhk": 3,
+      "sqft": 1536,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 78.05,
+      "price_per_sqft": 5081
+    },
+    {
+      "id": 412,
+      "location": "Indiranagar",
+      "bhk": 5,
+      "sqft": 3413,
+      "bath": 4,
+      "society_type": "Villa",
+      "price": 311.73,
+      "price_per_sqft": 9134
+    },
+    {
+      "id": 413,
+      "location": "Indiranagar",
+      "bhk": 2,
+      "sqft": 1144,
+      "bath": 3,
+      "society_type": "Independent House",
+      "price": 128.53,
+      "price_per_sqft": 11235
+    },
+    {
+      "id": 414,
+      "location": "HSR Layout",
+      "bhk": 1,
+      "sqft": 497,
+      "bath": 1,
+      "society_type": "Independent House",
+      "price": 44.1,
+      "price_per_sqft": 8873
+    },
+    {
+      "id": 415,
+      "location": "Marathahalli",
+      "bhk": 2,
+      "sqft": 913,
+      "bath": 2,
+      "society_type": "Builder Floor",
+      "price": 44.85,
+      "price_per_sqft": 4912
+    },
+    {
+      "id": 416,
+      "location": "Hebbal",
+      "bhk": 2,
+      "sqft": 1120,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 62.54,
+      "price_per_sqft": 5584
+    },
+    {
+      "id": 417,
+      "location": "HSR Layout",
+      "bhk": 3,
+      "sqft": 1578,
+      "bath": 2,
+      "society_type": "Independent House",
+      "price": 145.05,
+      "price_per_sqft": 9192
+    },
+    {
+      "id": 418,
+      "location": "HSR Layout",
+      "bhk": 2,
+      "sqft": 1181,
+      "bath": 3,
+      "society_type": "Villa",
+      "price": 89.79,
+      "price_per_sqft": 7603
+    },
+    {
+      "id": 419,
+      "location": "Koramangala",
+      "bhk": 3,
+      "sqft": 1841,
+      "bath": 2,
+      "society_type": "Gated Community",
+      "price": 184.93,
+      "price_per_sqft": 10045
+    },
+    {
+      "id": 420,
+      "location": "Malleshwaram",
+      "bhk": 4,
+      "sqft": 2313,
+      "bath": 3,
+      "society_type": "Gated Community",
+      "price": 185.74,
+      "price_per_sqft": 8030
+    }
+  ]
+}

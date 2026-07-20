@@ -1,0 +1,10 @@
+{
+  "r2": 0.8729,
+  "mae": 13.22,
+  "rmse": 16.89,
+  "cv_mean": 0.8482,
+  "cv_std": 0.0421,
+  "n_train": 336,
+  "n_test": 84,
+  "algorithm": "Ridge Regression"
+}

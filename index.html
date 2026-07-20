@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bengaluru House Price Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-brand">
+      <span class="brand-icon">⬡</span>
+      <div>
+        <h1 class="brand-title">Bengaluru House Prices</h1>
+        <p class="brand-sub">Python · Data Science · Real Estate Analytics</p>
+      </div>
+    </div>
+    <div class="header-meta">
+      <span id="data-badge" class="badge badge-synthetic">Synthetic Data</span>
+      <span class="header-date" id="run-date"></span>
+    </div>
+  </div>
+</header>
+
+<!-- KPI Strip -->
+<section class="kpi-strip">
+  <div class="kpi-grid" id="kpi-grid"></div>
+</section>
+
+<!-- Filters -->
+<section class="filter-bar">
+  <div class="filter-inner">
+    <div class="filter-group">
+      <label>Location</label>
+      <select id="filter-location"><option value="">All Locations</option></select>
+    </div>
+    <div class="filter-group">
+      <label>BHK</label>
+      <select id="filter-bhk">
+        <option value="">All</option>
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>Min Price (₹L)</label>
+      <input type="number" id="filter-min-price" placeholder="e.g. 30" />
+    </div>
+    <div class="filter-group">
+      <label>Max Price (₹L)</label>
+      <input type="number" id="filter-max-price" placeholder="e.g. 500" />
+    </div>
+    <button class="btn-filter" id="btn-apply">Apply</button>
+    <button class="btn-reset"  id="btn-reset">Reset</button>
+  </div>
+</section>
+
+<!-- Charts Grid -->
+<main class="charts-section">
+  <div class="charts-grid">
+
+    <div class="chart-card wide">
+      <div class="card-header">
+        <h3>Average Price by Location</h3>
+        <span class="card-note">Top 15 localities ranked</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chart-location"></canvas></div>
+    </div>
+
+    <div class="chart-card">
+      <div class="card-header">
+        <h3>Price Distribution</h3>
+        <span class="card-note">Listing count by price bracket</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chart-price-dist"></canvas></div>
+    </div>
+
+    <div class="chart-card">
+      <div class="card-header">
+        <h3>BHK Configuration</h3>
+        <span class="card-note">Count & average price</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chart-bhk"></canvas></div>
+    </div>
+
+    <div class="chart-card">
+      <div class="card-header">
+        <h3>Price by Area Size</h3>
+        <span class="card-note">Average price per size bucket</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chart-size"></canvas></div>
+    </div>
+
+    <div class="chart-card">
+      <div class="card-header">
+        <h3>Bathroom Analysis</h3>
+        <span class="card-note">Avg price by no. of bathrooms</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chart-bath"></canvas></div>
+    </div>
+
+    <div class="chart-card wide" id="soc-card">
+      <div class="card-header">
+        <h3>Society Type Breakdown</h3>
+        <span class="card-note">Count by property category</span>
+      </div>
+      <div class="chart-wrap"><canvas id="chart-society"></canvas></div>
+    </div>
+
+  </div>
+</main>
+
+<!-- Listings Table -->
+<section class="listings-section">
+  <div class="listings-header">
+    <h2>All Listings</h2>
+    <div class="listings-controls">
+      <input type="text" id="search-box" placeholder="Search location…" />
+      <span id="listing-count" class="listing-count-badge"></span>
+    </div>
+  </div>
+  <div class="table-wrap">
+    <table id="listings-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Location</th>
+          <th>BHK</th>
+          <th>Sqft</th>
+          <th>Bath</th>
+          <th>Type</th>
+          <th>Price (₹L)</th>
+          <th>₹/sqft</th>
+        </tr>
+      </thead>
+      <tbody id="listings-body"></tbody>
+    </table>
+  </div>
+  <div class="pagination" id="pagination"></div>
+</section>
+
+<footer class="site-footer">
+  <p>Python with Data Science · Course Project · Bengaluru House Price Dashboard</p>
+  <p>Built with <strong>pandas · numpy · scikit-learn · Chart.js</strong></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
